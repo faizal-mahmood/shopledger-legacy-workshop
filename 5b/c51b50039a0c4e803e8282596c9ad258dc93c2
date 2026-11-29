@@ -1,0 +1,23 @@
+test/invoice.test.js
+  s_e6a3dea943d63b::t_3a2e9d3d96b662 1-26,41-56,58-60,62-63,65-66,72-73,75,77,79-80,91-110
+  s_e6a3dea943d63b::t_083232df7d3468 27-40
+  s_e6a3dea943d63b::t_c3d49c82f430c6 57,61,64,67-71,74,76,78,81-90
+lib/invoice.js
+  s_e6a3dea943d63b::t_c3d49c82f430c6 2,16-29,33-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5bc51b50039a0c4e803e8282596c9ad258dc93c2",
+  "prompts": {},
+  "sessions": {
+    "s_e6a3dea943d63b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225ec-d7c1-7342-9974-535eced0b62b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Faizal Mahmood <129145958+codebyfaizal@users.noreply.github.com>"
+    }
+  }
+}
